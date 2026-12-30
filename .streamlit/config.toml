@@ -1,0 +1,25 @@
+[server]
+# This computer only: anyone who can open the page can approve replies.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# Kairo tokens (kairo@1.0.0) for the parts Streamlit draws itself.
+[theme]
+base = "dark"
+primaryColor = "#FF6B2C"
+backgroundColor = "#050506"
+secondaryBackgroundColor = "#121216"
+textColor = "#F4F4F6"
+borderColor = "#26262B"
+dataframeBorderColor = "#1C1C20"
+dataframeHeaderBackgroundColor = "#121216"
+codeBackgroundColor = "#050506"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+headingFont = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&display=swap, sans-serif"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&display=swap, monospace"
+codeFontSize = "13px"

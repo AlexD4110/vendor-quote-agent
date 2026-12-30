@@ -1,0 +1,6 @@
+agentmail==2.0.44
+groq==1.7.0
+pydantic==2.14.4
+python-dotenv==1.2.5
+streamlit==1.69.0
+pytest==9.2.0

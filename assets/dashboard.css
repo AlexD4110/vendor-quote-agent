@@ -1,0 +1,80 @@
+/* Applies the Kairo tokens (kairo@1.0.0, see kairo-1.0.0.css) to Streamlit's own widgets. */
+
+/* Ground: masked grid and one soft orb */
+[data-testid="stApp"] { background: var(--kr-bg); }
+[data-testid="stApp"]::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .6;
+  background-image: linear-gradient(var(--kr-line) 1px, transparent 1px), linear-gradient(90deg, var(--kr-line) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 20%, transparent 75%);
+}
+[data-testid="stApp"]::after {
+  content: ""; position: fixed; top: -260px; right: -120px; width: 560px; height: 560px; border-radius: 50%;
+  background: var(--kr-accent); filter: blur(90px); opacity: .1; pointer-events: none;
+}
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMain"] { z-index: 1; }
+[data-testid="stMainBlockContainer"] { max-width: var(--kr-maxw); padding: 28px var(--kr-gut) 80px; }
+
+/* Kairo markup placed inside Streamlit */
+.vq.kr { background: transparent; overflow: visible; }
+.vq .kr-brand { margin-bottom: 40px; }
+.vq h1 { font: 700 clamp(40px, 5vw, 64px)/1 var(--kr-font-display); letter-spacing: -.05em; word-spacing: .06em; margin: 18px 0 0; padding: 0; }
+.vq h2 { font: 700 var(--kr-h3)/1.05 var(--kr-font-display); letter-spacing: -.04em; word-spacing: .06em; margin: 14px 0 0; padding: 0; }
+.vq-section { margin-top: 56px; }
+
+.vq-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--kr-gap); margin-top: 32px; }
+.vq-figure { border-top: var(--kr-hair) solid var(--kr-line2); padding-top: 18px; }
+.vq-figure .kr-stat-num { font-size: 56px; }
+.vq-figure p { margin: 8px 0 0; font-size: 15px; }
+
+.vq-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: var(--kr-gap); }
+.vq-cards .kr-card { min-height: 0; padding: 26px; }
+.vq-cards .kr-tag { margin-bottom: 10px; overflow-wrap: anywhere; }
+.vq-cards h3 { font: 600 18px/1.25 var(--kr-font-display); letter-spacing: -.02em; margin: 0; padding: 0; overflow-wrap: anywhere; }
+.vq-price { font: 700 30px/1.1 var(--kr-font-display); letter-spacing: -.04em; margin: 22px 0 20px; overflow-wrap: anywhere; }
+.vq.kr .vq-cards dl { margin: 0; padding: 0; }
+.vq-cards dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: var(--kr-hair) solid var(--kr-line); font-size: 14px; }
+.vq-cards dt { color: var(--kr-muted); font-weight: 400; }
+.vq-cards dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.vq-missing { color: var(--kr-rose); }
+.vq.kr .vq-flags { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.vq-flags li { margin: 0; padding: 5px 10px; border-radius: var(--kr-r-chip); font-size: 12.5px; line-height: 1.35;
+  color: var(--kr-accent2); background: color-mix(in srgb, var(--kr-accent) 14%, transparent); }
+.vq-flags .vq-clear { color: var(--kr-mint); background: color-mix(in srgb, var(--kr-mint) 12%, transparent); }
+
+/* Reply cards */
+[class*="st-key-reply-"] {
+  border-radius: var(--kr-r-card); border: var(--kr-hair) solid var(--kr-line); padding: 26px;
+  background: linear-gradient(180deg, var(--kr-card2), var(--kr-card));
+}
+[class*="st-key-reply-"] [data-testid="stCode"] pre { border-radius: var(--kr-r-chip); background: var(--kr-bg); border: var(--kr-hair) solid var(--kr-line); }
+
+/* Buttons. Ink on orange, not white: white on this orange is too faint to read well. */
+[data-testid="stButton"] button {
+  height: 46px; padding: 0 22px; border-radius: var(--kr-pill); white-space: nowrap;
+  transition: transform var(--kr-dur-quick) var(--kr-ease), box-shadow var(--kr-dur-quick) var(--kr-ease);
+}
+[data-testid="stButton"] button p { font-weight: 600; font-size: 15px; }
+[data-testid="stButton"] button:hover { transform: translateY(-2px); }
+[data-testid="stBaseButton-primary"] {
+  border: 0; color: var(--kr-paper-ink); background: linear-gradient(180deg, var(--kr-accent-hi), var(--kr-accent));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), var(--kr-glow-accent);
+}
+[data-testid="stBaseButton-primary"]:is(:hover, :focus, :active) { color: var(--kr-paper-ink); background: var(--kr-accent-hi); }
+[data-testid="stBaseButton-secondary"] { border: var(--kr-hair) solid var(--kr-line2); background: rgba(255, 255, 255, .04); }
+[data-testid="stButton"] button:focus-visible { outline: 2px solid var(--kr-accent2); outline-offset: 3px; }
+
+/* Fields, tables, messages */
+[data-testid="stTextInputRootElement"], [data-testid="stMultiSelect"] .react-aria-ComboBox > div {
+  border-radius: var(--kr-r-chip); border-color: var(--kr-line2); background: var(--kr-card);
+}
+[data-testid="stTextInputRootElement"]:focus-within { border-color: var(--kr-accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--kr-accent) 14%, transparent); }
+[data-testid="stMultiSelectTagsContainer"] [aria-label="Selected values"] > :has(button) { background: color-mix(in srgb, var(--kr-accent) 18%, transparent); color: var(--kr-accent2); border-radius: var(--kr-pill); }
+[data-testid="stDataFrame"] { border-radius: var(--kr-r-chip); overflow: hidden; }
+[data-testid="stAlertContainer"] { border-radius: var(--kr-r-chip); }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-testid="stButton"] button, .vq * { animation: none !important; transition: none !important; }
+  [data-testid="stButton"] button:hover { transform: none; }
+}

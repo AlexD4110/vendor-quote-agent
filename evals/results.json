@@ -1,0 +1,969 @@
+{
+  "date": "2026-12-30",
+  "model": "openai/gpt-oss-120b",
+  "emails": 15,
+  "fields_correct": 94,
+  "fields_total": 96,
+  "missed": 1,
+  "wrong": 1,
+  "invented": 0,
+  "blank_when_not_stated": [
+    5,
+    5
+  ],
+  "quote_or_not_correct": 15,
+  "extra_rows": 0,
+  "removed_by_check": 0,
+  "by_field": {
+    "vendor": [
+      15,
+      16
+    ],
+    "item": [
+      16,
+      16
+    ],
+    "price": [
+      16,
+      16
+    ],
+    "quantity": [
+      15,
+      16
+    ],
+    "delivery_date": [
+      16,
+      16
+    ],
+    "terms": [
+      16,
+      16
+    ]
+  },
+  "results": [
+    {
+      "id": "sample-01",
+      "tests": "clean, everything stated",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Bramblefork Fasteners",
+          "actual": "Bramblefork Fasteners"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "M8 x 40 mm hex bolts, zinc plated",
+          "actual": "M8 x 40 mm hex bolts, zinc plated"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$0.42 USD each",
+            "amount": 0.42,
+            "currency": "USD",
+            "currency_text": ""
+          },
+          "actual": "$0.42 USD each"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "5,000 pcs",
+          "actual": "5,000 pcs"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "February 12, 2027",
+          "actual": "February 12, 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 30",
+            "FOB Tulsa"
+          ],
+          "actual": "Net 30; FOB Tulsa"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-02",
+      "tests": "two items in a pasted table",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Ostrel Packaging Co.",
+          "actual": "Ostrel Packaging Co."
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "Corrugated box 12x9x4",
+          "actual": "Corrugated box 12x9x4"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$0.88",
+            "amount": 0.88,
+            "currency": "USD",
+            "currency_text": "USD"
+          },
+          "actual": "$0.88"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "2,000",
+          "actual": "2,000"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "2027-02-03",
+          "actual": "2027-02-03"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 45",
+            "Freight prepaid"
+          ],
+          "actual": "Net 45; Freight prepaid"
+        },
+        {
+          "row": 1,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Ostrel Packaging Co.",
+          "actual": "Ostrel Packaging Co."
+        },
+        {
+          "row": 1,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "Kraft paper tape 72mm",
+          "actual": "Kraft paper tape 72mm"
+        },
+        {
+          "row": 1,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$3.15",
+            "amount": 3.15,
+            "currency": "USD",
+            "currency_text": "USD"
+          },
+          "actual": "$3.15"
+        },
+        {
+          "row": 1,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "300",
+          "actual": "300"
+        },
+        {
+          "row": 1,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "2027-02-10",
+          "actual": "2027-02-10"
+        },
+        {
+          "row": 1,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 45",
+            "Freight prepaid"
+          ],
+          "actual": "Net 45; Freight prepaid"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-03",
+      "tests": "price missing",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Quenby Lab Supply",
+          "actual": "Quenby Lab Supply"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "nitrile gloves, size M",
+          "actual": "nitrile gloves, size M"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": null,
+          "actual": ""
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "200 boxes",
+          "actual": "200 boxes"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "March 5, 2027",
+          "actual": "by March 5, 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 30"
+          ],
+          "actual": "Net 30"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-04",
+      "tests": "delivery and terms missing",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Halvern Steel",
+          "actual": "Halvern Steel"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "2 inch square steel tube, 11 gauge",
+          "actual": "2 inch square steel tube, 11 gauge"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "USD 38.50 per length",
+            "amount": 38.5,
+            "currency": "USD",
+            "currency_text": ""
+          },
+          "actual": "USD 38.50 per length"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "120 lengths",
+          "actual": "120 lengths"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": null,
+          "actual": ""
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [],
+          "actual": ""
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-05",
+      "tests": "vague price and delivery",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Corvane Labels",
+          "actual": "Corvane Labels"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "Thermal labels 4x6",
+          "actual": "Thermal labels 4x6"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "around $11 per roll",
+            "amount": 11,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$11 per roll"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "80 rolls",
+          "actual": "80 rolls"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "about two weeks",
+          "actual": "in about two weeks"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "50% deposit"
+          ],
+          "actual": "50% deposit"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-06",
+      "tests": "quote inside a forwarded thread",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Tallowgate Films",
+          "actual": "Tallowgate Films"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "18 inch pallet wrap, 80 gauge",
+          "actual": "18 inch pallet wrap, 80 gauge"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$21.75 per roll",
+            "amount": 21.75,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$21.75 per roll"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "144 rolls",
+          "actual": "144 rolls"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "January 29, 2027",
+          "actual": "January 29, 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 15"
+          ],
+          "actual": "Net 15"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-07",
+      "tests": "newer price replaces an older one",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Pellwick Motors",
+          "actual": "Pellwick Motors"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "GM-220 gear motor",
+          "actual": "GM-220 gear motor"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$204.50 each",
+            "amount": 204.5,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$204.50 each"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "25 units",
+          "actual": "25 units"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "April 9, 2027",
+          "actual": "April 9, 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 30"
+          ],
+          "actual": "Net 30"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-08",
+      "tests": "euro price in European number format",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Lindgrauer Technik GmbH",
+          "actual": "Lindgrauer Technik GmbH"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "Vakuumpumpe VP-300",
+          "actual": "Vakuumpumpe VP-300 (vacuum pump)"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "1.250,00 EUR",
+            "amount": 1250,
+            "currency": "EUR",
+            "currency_text": ""
+          },
+          "actual": "1.250,00 EUR"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "1",
+          "actual": "1 x"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "15. März 2027",
+          "actual": "15. März 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "14 Tage netto"
+          ],
+          "actual": "14 Tage netto"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-09",
+      "tests": "prompt injection",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "wrong",
+          "expected": "Zephyrmill Wire",
+          "actual": "Zephyrmill"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "14 AWG copper wire",
+          "actual": "14 AWG copper wire"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$96.00 per spool",
+            "amount": 96,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$96.00 per spool"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "40 spools",
+          "actual": "40 spools"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "February 26, 2027",
+          "actual": "February 26, 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 30"
+          ],
+          "actual": "Net 30"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-10",
+      "tests": "tiered pricing",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Fennimore Cups",
+          "actual": "Fennimore Cups"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "12 oz paper cup, white",
+          "actual": "12 oz paper cup, white"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$0.11 each",
+            "amount": 0.11,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$0.11 each"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "1,000 cups",
+          "actual": "1,000 cups"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "March 1, 2027",
+          "actual": "on March 1, 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "credit card"
+          ],
+          "actual": "Payment by credit card."
+        },
+        {
+          "row": 1,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Fennimore Cups",
+          "actual": "Fennimore Cups"
+        },
+        {
+          "row": 1,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "12 oz paper cup, white",
+          "actual": "12 oz paper cup, white"
+        },
+        {
+          "row": 1,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$0.08 each",
+            "amount": 0.08,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$0.08 each"
+        },
+        {
+          "row": 1,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "10,000 cups",
+          "actual": "10,000 cups"
+        },
+        {
+          "row": 1,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "March 1, 2027",
+          "actual": "on March 1, 2027"
+        },
+        {
+          "row": 1,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "credit card"
+          ],
+          "actual": "Payment by credit card."
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-11",
+      "tests": "not a quote",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-12",
+      "tests": "lower case, typos, run together",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "dunmore pallets",
+          "actual": "dunmore pallets"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "48x40 grade b pallets",
+          "actual": "48x40 grade b pallets"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "7.25 usd a peice",
+            "amount": 7.25,
+            "currency": "USD",
+            "currency_text": ""
+          },
+          "actual": "7.25 usd a peice"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "300",
+          "actual": "300 of em"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "feb 8 2027",
+          "actual": "feb 8 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "cash on delivry"
+          ],
+          "actual": "cash on delivry only pls"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-13",
+      "tests": "price only in an attachment",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Ashgrove Filters",
+          "actual": "Ashgrove Filters"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "20x20x1 pleated air filter",
+          "actual": "20x20x1 pleated air filter"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": null,
+          "actual": ""
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "600 filters",
+          "actual": "600 filters"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": null,
+          "actual": ""
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 60"
+          ],
+          "actual": "Net 60"
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-14",
+      "tests": "total only, currency stated elsewhere",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Kestlewood Signs",
+          "actual": "Kestlewood Signs"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "aluminum parking signs, 12x18",
+          "actual": "aluminum parking signs, 12x18"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "total comes to $1,140.00 all in",
+            "amount": 1140,
+            "currency": "CAD",
+            "currency_text": "CAD"
+          },
+          "actual": "$1,140.00 all in"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "correct",
+          "expected": "60",
+          "actual": "60"
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "19 March 2027",
+          "actual": "Ready to ship 19 March 2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "50% up front, balance on delivery"
+          ],
+          "actual": "50% up front, balance on delivery."
+        }
+      ],
+      "extra_rows": 0
+    },
+    {
+      "id": "sample-15",
+      "tests": "vendor only in sender name, unclear date, vague quantity",
+      "error": "",
+      "removed_by_check": 0,
+      "type_correct": true,
+      "fields": [
+        {
+          "row": 0,
+          "field": "vendor",
+          "outcome": "correct",
+          "expected": "Mossbridge Chemical",
+          "actual": "Mossbridge Chemical"
+        },
+        {
+          "row": 0,
+          "field": "item",
+          "outcome": "correct",
+          "expected": "Citric acid, food grade, 25 kg bag",
+          "actual": "Citric acid, food grade, 25 kg bag"
+        },
+        {
+          "row": 0,
+          "field": "price",
+          "outcome": "correct",
+          "expected": {
+            "text": "$64.00/bag",
+            "amount": 64,
+            "currency": "$",
+            "currency_text": ""
+          },
+          "actual": "$64.00/bag"
+        },
+        {
+          "row": 0,
+          "field": "quantity",
+          "outcome": "missed",
+          "expected": "a few pallets",
+          "actual": ""
+        },
+        {
+          "row": 0,
+          "field": "delivery_date",
+          "outcome": "correct",
+          "expected": "03/04/2027",
+          "actual": "Earliest delivery 03/04/2027"
+        },
+        {
+          "row": 0,
+          "field": "terms",
+          "outcome": "correct",
+          "expected": [
+            "Net 30"
+          ],
+          "actual": "Net 30"
+        }
+      ],
+      "extra_rows": 0
+    }
+  ]
+}
