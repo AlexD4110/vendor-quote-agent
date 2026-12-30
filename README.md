@@ -148,3 +148,7 @@ The offline tests check everything except the model, using stand-ins for Groq an
 - Email text is sent to Groq, and AgentMail stores the emails. Check that your vendor agreements allow this.
 - Consider turning on Zero Data Retention in Groq's [data controls](https://console.groq.com/settings/data-controls).
 - Use a production model. The default, `openai/gpt-oss-120b`, is one.
+
+## License
+
+MIT, see `LICENSE`. The Kairo CSS file is by Ray Velez and has its own MIT notice in `assets/KAIRO-LICENSE.txt`.
