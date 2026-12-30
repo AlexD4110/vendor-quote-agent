@@ -2,11 +2,25 @@
 
 Reads vendor quotes from one email inbox, puts the details in a table, and drafts replies. You approve every reply before it is sent.
 
+![Dashboard showing how many replies are waiting, with three quotes to compare](docs/dashboard.png)
+
+*All screenshots use made-up sample data.*
+
 ## The problem
 
 Vendor quotes arrive as free-form emails. Prices, dates and terms are written differently each time, and some are left out. Copying them into a spreadsheet is slow, and it is easy to miss a gap or fill one in by guessing.
 
 This tool copies what the email says, flags what it does not say, and never fills a gap.
+
+## What it looks like
+
+**Compare quotes.** Missing details are flagged, never filled in.
+
+![Two quotes side by side; one has its price and delivery date marked as missing](docs/compare.png)
+
+**Approve or reject each reply.** The vendor's email sits next to the draft.
+
+![A vendor email beside a draft reply asking for the unit price, with Approve and Reject buttons](docs/reply.png)
 
 ## How it works
 
@@ -67,7 +81,7 @@ The demo uses sample emails and sends nothing. Its values come from the answer k
 
 ## Page design
 
-The page uses the InstaLanding Kairo design system (kairo@1.0.0). `assets/kairo-1.0.0.css` is an unmodified copy, `assets/dashboard.css` applies it to Streamlit, and `.streamlit/config.toml` sets the matching theme. Start Streamlit from this folder or the theme will not load. Fonts come from Google Fonts, so the page contacts Google when it opens.
+The page uses the InstaLanding Kairo design system (kairo@1.0.0). `assets/kairo-1.0.0.css` is an unmodified copy, used under the MIT license (`assets/KAIRO-LICENSE.txt`), `assets/dashboard.css` applies it to Streamlit, and `.streamlit/config.toml` sets the matching theme. Start Streamlit from this folder or the theme will not load. Fonts come from Google Fonts, so the page contacts Google when it opens.
 
 ## Results
 
